@@ -58,9 +58,10 @@ import BMICalculator from './Bmicalculator';
  root.render(
  <React.StrictMode>
   <BMICalculator />
+  <RegistrationForm />
   {/* <ControlledForm/>
   <UncontrolledForm />
-  <RegistrationForm />
+
   <Register/>
   <Parent />
   <ParentComponet />
